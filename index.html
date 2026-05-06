@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supriya Pradhan | Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <h2 class="logo">Supriya</h2>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav class="nav-links" id="navLinks">
+    <a href="#">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Supriya Pradhan</span></h1>
+      <h2 id="typing"></h2>
+
+      <p class="intro">
+        I build modern, responsive and user-friendly web applications.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">🚀 View Projects</a>
+        <a href="resume.png" target="_blank" class="btn-outline">📄 Resume</a>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/supriyapradhan315-rgb" target="_blank">🐱 GitHub</a>
+        <a href="https://www.linkedin.com/in/supriya-pradhan-3bb78b3b7" target="_blank">💼 LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="profile.jpg" class="profile">
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about hidden">
+  <h2>About Me</h2>
+
+  <p class="about-text">
+    I'm <strong>Supriya Pradhan</strong>, a passionate and self-motivated 
+    <span>Web Developer</span> who loves building modern, responsive and 
+    user-friendly websites.
+  </p>
+
+  <p class="about-text">
+    I have hands-on experience in <strong>HTML, CSS, JavaScript</strong> and 
+    I’m currently exploring <strong>Full Stack Development (MERN)</strong>.
+  </p>
+
+  <p class="about-text">
+    I enjoy solving real-world problems through code and continuously 
+    improving my skills by building projects like 
+    <strong>Amazon Clone, Calculator, and Quiz App</strong>.
+  </p>
+
+  <p class="about-text">
+    My goal is to become a professional developer and contribute to 
+    impactful tech solutions.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="skills hidden">
+  <h2>Skills</h2>
+  <div class="skill-container">
+    <div class="skill-box">HTML</div>
+    <div class="skill-box">CSS</div>
+    <div class="skill-box">JavaScript</div>
+    <div class="skill-box">Python</div>
+    <div class="skill-box">Node.js</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects hidden" id="projects">
+  <h2>My Projects</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="amazon.png" class="project-img">
+      <h3>Amazon Clone</h3>
+      <p>E-commerce UI</p>
+
+      <div class="buttons">
+        <a href="https://github.com/supriyapradhan315-rgb/amazon-clone" target="_blank">GitHub</a>
+        <a href="https://supriyapradhan315-rgb.github.io/amazon-clone/" target="_blank">Live</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="calculator.png" class="project-img">
+      <h3>Calculator</h3>
+      <p>JS Calculator</p>
+
+      <div class="buttons">
+        <a href="https://github.com/supriyapradhan315-rgb/calculator-app" target="_blank">GitHub</a>
+        <a href="https://supriyapradhan315-rgb.github.io/calculator-app/" target="_blank">Live</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="quiz.png" class="project-img">
+      <h3>Quiz App</h3>
+      <p>Interactive Quiz</p>
+
+      <div class="buttons">
+        <a href="https://github.com/supriyapradhan315-rgb/Quiz.app" target="_blank">GitHub</a>
+        <a href="https://supriyapradhan315-rgb.github.io/Quiz.app/" target="_blank">Live</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact hidden" id="contact">
+  <h2>Contact</h2>
+  <p>Email: supriyapradhan315@gmail.com</p>
+</section>
+
+<!-- SCROLL BUTTON -->
+<button onclick="scrollToTop()" id="topBtn">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
